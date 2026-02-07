@@ -160,15 +160,11 @@ Docker support
 
 🧑‍💻 Author
 
-Esvanth M.
+Esvanth M,
 AI & Software Engineering Enthusiast
 
 🏁 Conclusion
 
 This project demonstrates how agent-based systems can be built locally using clean software architecture principles, making it ideal for:
 
-Academic submissions
-
-Resume projects
-
-Agent-based AI experimentation
+   Agent-based AI experimentation
